@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign Up - Pixelate.io</title>
+  <link rel="stylesheet" href="Styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Firebase App (core) -->
+<script src="https://www.gstatic.com/firebasejs/10.1.0/firebase-app.js"></script>
+<!-- Firebase Authentication -->
+<script src="https://www.gstatic.com/firebasejs/10.1.0/firebase-auth.js"></script>
+
+
+</head>
+<body>
+  <div class="animated-bg">
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
+    <div class="star s1"></div>
+    <div class="star s2"></div>
+  </div>
+
+  <div class="auth-container">
+    <div class="auth-box">
+      <form id="signup-form" class="auth-form">
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+      <div class="auth-actions">
+        <p>Already have an account? <a href="#" id="show-login">Log in</a></p>
+        <div class="or">Or</div>
+        <!-- <button><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"> Sign up with Google</button> -->
+         <button onclick="googleLogin()">Sign up with Google</button>
+
+        <button><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg"> Sign up with Facebook</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="Scripts.js"></script>
+</body>
+</html>
